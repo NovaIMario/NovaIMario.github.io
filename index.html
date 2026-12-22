@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NovaIMario: projects</title>
+<meta name="description" content="Systems, compilers, machine learning, graphics and games, each one live in the browser with tests behind it.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <h1>NovaIMario</h1>
+  <p class="lede">I build things that run: a matching engine, a Raft store tested by simulation, a compiler to WebAssembly,
+    a neural network from scratch, and a game live on Roblox. Every project below has a live demo and tests behind it.</p>
+  <nav class="links">
+    <a href="https://github.com/NovaIMario">GitHub</a>
+    <a href="#systems">Systems</a>
+    <a href="#ml">ML &amp; data</a>
+    <a href="#games">Graphics &amp; games</a>
+  </nav>
+</header>
+
+<main>
+<section id="systems">
+  <h2>Systems</h2>
+  <div class="grid">
+    <article class="card">
+      <h3>Order book matching engine</h3>
+      <p class="stat">31 M orders/s · C++20</p>
+      <p>A price-time priority limit order book, differential-tested against a <code>std::map</code> reference book and 2.3-4.2× faster
+        than it. A live agent-based market simulation runs it in the browser.</p>
+      <p class="tags">C++20 · CMake · benchmarking · differential testing</p>
+      <p class="go"><a href="https://novaimario.github.io/orderbook/">Live demo</a> <a href="https://github.com/NovaIMario/orderbook">Code</a></p>
+    </article>
+    <article class="card">
+      <h3>Raft, tested by simulation</h3>
+      <p class="stat">1,000 seeds · 0 violations · 384k ops checked</p>
+      <p>A Raft key-value store with PreVote and snapshots, run in a deterministic simulator with
+        seeded crashes, partitions
+        and seeded clocks. A linearizability checker and shrunk bug reproductions you can watch
+        step by step.</p>
+      <p class="tags">distributed systems · deterministic simulation testing · fuzzing</p>
+      <p class="go"><a href="https://novaimario.github.io/raft-sim/">Live demo</a> <a href="https://github.com/NovaIMario/raft-sim">Code</a></p>
+    </article>
+    <article class="card">
+      <h3>Kiln: a compiler to WebAssembly</h3>
+      <p class="stat">From scratch · differential fuzzing nightly</p>
+      <p>A small typed language: lexer, parser, type checker and a code generator emitting WebAssembly binaries directly,
+        with a browser playground. A reference interpreter and a fuzzer compare the two on fresh programs every night;
+        both bugs it found became regression tests.</p>
+      <p class="tags">compilers · type systems · WebAssembly · fuzzing</p>
+      <p class="go"><a href="https://novaimario.github.io/kiln/">Playground</a> <a href="https://github.com/NovaIMario/kiln">Code</a></p>
+    </article>
+  </div>
+</section>
+
+<section id="ml">
+  <h2>ML &amp; data</h2>
+  <div class="grid">
+    <article class="card">
+      <h3>scratchnet</h3>
+      <p class="stat">99.14% on MNIST · NumPy only</p>
+      <p>A convolutional network with every forward and backward pass written by hand, each gradient checked against
+        finite differences in float64. The trained model runs live in the browser on what you draw.</p>
+      <p class="tags">deep learning · NumPy · gradient checking</p>
+      <p class="go"><a href="https://novaimario.github.io/scratchnet/">Live demo</a> <a href="https://github.com/NovaIMario/scratchnet">Code</a></p>
+    </article>
+    <article class="card">
+      <h3>UK tech tracker</h3>
+      <p class="stat">127 employers · updated twice a day</p>
+      <p>Internships, placements and graduate roles collected from employers' own job boards by a scheduled pipeline that
+        paces requests, marks stale sources and publishes a searchable static site.</p>
+      <p class="tags">data pipelines · GitHub Actions · scraping politely</p>
+      <p class="go"><a href="https://novaimario.github.io/uk-tech-tracker/">Live site</a> <a href="https://github.com/NovaIMario/uk-tech-tracker">Code</a></p>
+    </article>
+    <article class="card">
+      <h3>Volatility surfaces</h3>
+      <p class="stat">Live Deribit data · SVI fits</p>
+      <p>Bitcoin and Ether implied-volatility surfaces fitted with SVI and eSSVI, checked for calendar and butterfly
+        arbitrage, with implied densities and realised-versus-implied comparisons.</p>
+      <p class="tags">quant finance · numerical fitting · live APIs</p>
+      <p class="go"><a href="https://novaimario.github.io/vol-surface/">Live site</a> <a href="https://github.com/NovaIMario/vol-surface">Code</a></p>
+    </article>
+  </div>
+</section>
+
+<section id="games">
+  <h2>Graphics &amp; games</h2>
+  <div class="grid">
+    <article class="card featured">
+      <h3>Riddlewild <span class="badge">live on Roblox</span></h3>
+      <p class="stat">1,700+ automated tests · 11 published versions</p>
+      <p>An original creature-taming and puzzle adventure: turn-based battles, thirteen kinds of generated logic puzzles
+        with solvers and par scores, daily tasks, timed events, duels between players, and a server-authoritative
+        design that rejects forged client requests.</p>
+      <p class="tags">Luau · game design · server authority · procedural puzzles</p>
+      <p class="go"><a href="https://www.roblox.com/games/99241124802139/Riddlewild">Play it</a></p>
+    </article>
+    <article class="card">
+      <h3>Black hole observatory</h3>
+      <p class="stat">Ray-traced Schwarzschild spacetime · WebGL 2</p>
+      <p>Every pixel's light is traced through curved spacetime in a shader: gravitational lensing, Doppler beaming and a
+        photon-path inspector, with a guided tour.</p>
+      <p class="tags">GPU programming · physics · shaders</p>
+      <p class="go"><a href="https://novaimario.github.io/black-hole-observatory/">Fly around it</a> <a href="https://github.com/NovaIMario/black-hole-observatory">Code</a></p>
+    </article>
+    <article class="card">
+      <h3>Port Calloway</h3>
+      <p class="stat">Open-world driving · three.js</p>
+      <p>A procedural city with traffic and police AI, a searchlight helicopter, weather, boats and story jobs, all in the
+        browser with no build step and a node test suite.</p>
+      <p class="tags">game AI · procedural generation · three.js</p>
+      <p class="go"><a href="https://novaimario.github.io/port-calloway/">Play it</a> <a href="https://github.com/NovaIMario/port-calloway">Code</a></p>
+    </article>
+  </div>
+</section>
+
+<section id="more">
+  <h2>Also</h2>
+  <ul class="more">
+    <li><a href="https://novaimario.github.io/terrene/">Terrene</a>: an endless world raymarched live in WebGL 2.</li>
+    <li><a href="https://novaimario.github.io/poker-lab/">Poker lab</a>: no-limit hold'em against five bot styles, with an equity coach.</li>
+    <li><a href="https://novaimario.github.io/quant-dojo/">Quant dojo</a>: drills for trading interviews.</li>
+    <li><a href="https://algoready-yqza.onrender.com/">AlgoReady</a>: a full-stack competitive programming platform with an in-browser editor.</li>
+    <li>Competitive programming bots: Cambridge Battlecode 2026 participant; MIT Battlecode 2027 entrant.</li>
+  </ul>
+</section>
+</main>
+
+<footer>
+  <p>Every link above is live. Source for everything except the Roblox game is on
+    <a href="https://github.com/NovaIMario">GitHub</a>.</p>
+</footer>
+</body>
+</html>

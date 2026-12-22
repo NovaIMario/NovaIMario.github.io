@@ -110,7 +110,8 @@ end</code></pre>
       <tr><td>Core</td><td>102</td><td>battle rules, catching, encounters</td></tr>
     </tbody>
   </table>
-  <p>All 1,959 run from the command line in about 15 seconds, and again inside Roblox Studio before a release.</p>
+  <p>Every push that changes the game runs the whole suite on GitHub Actions: 1,959 tests plus a boot check of all 18
+    server scripts. The tests run again inside Roblox Studio before a release.</p>
   <ul>
     <li><b>A stand-in for Roblox.</b> A small mock supplies players, events, menus and a clock that tests can move
       forward. The real client scripts for duels and wild encounters run in it against the real server code, with
@@ -145,8 +146,8 @@ end</code></pre>
 <section id="next">
   <h2>What I'd do next</h2>
   <ul>
-    <li>Run the whole suite automatically on every push. Today it is run by hand before a merge.</li>
-    <li>Extend the mock to every client script. So far it covers the riskiest ones.</li>
+    <li>Extend the mock to every client script. So far it covers the riskiest ones, and those runs aren't part of the
+      automatic suite yet.</li>
     <li>Script the data erasure steps, so that a request doesn't depend on someone following a list.</li>
     <li>Use play data to set puzzle difficulty, which is judged by playtests now.</li>
   </ul>
